@@ -1,5 +1,7 @@
 package sheridan.stortim.librarydataserver.controller;
 
+import io.swagger.v3.oas.annotations.Operation;
+import io.swagger.v3.oas.annotations.Parameter;
 import sheridan.stortim.librarydataserver.data.Book;
 import sheridan.stortim.librarydataserver.data.BookRepository;
 import org.springframework.web.bind.annotation.GetMapping;
@@ -20,13 +22,18 @@ public class BookController {
         this.bookRepository = bookRepository;
     }
 
+    @Operation(summary = "Returns all books")
     @GetMapping("/allBooks")
     public List<Book> getAllBooks () {
         return bookRepository.findAll();
     }
 
+    @Operation(summary = "Returns a single book given an Id")
     @GetMapping("/{id}")
-    public Optional<Book> getBookById (@PathVariable String id) {
+    public Optional<Book> getBookById (
+            @Parameter(description = "Book Id")
+            @PathVariable String id
+    ) {
         return bookRepository.findById(id);
     }
 }
