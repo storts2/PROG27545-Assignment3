@@ -1,4 +1,4 @@
-package data;
+package sheridan.stortim.librarydataserver.data;
 
 import jakarta.annotation.PostConstruct;
 import lombok.extern.slf4j.Slf4j;

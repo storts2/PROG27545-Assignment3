@@ -1,4 +1,4 @@
-package data;
+package sheridan.stortim.librarydataserver.data;
 
 import lombok.Getter;
 import lombok.NoArgsConstructor;

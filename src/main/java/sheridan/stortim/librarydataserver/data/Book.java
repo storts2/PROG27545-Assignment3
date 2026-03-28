@@ -1,4 +1,4 @@
-package data;
+package sheridan.stortim.librarydataserver.data;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.Id;
@@ -12,10 +12,10 @@ import lombok.*;
 @ToString
 public class Book {
     @Id
-    private String bookId;
+    private String itemId;
     private String isbn;
     private String bookTitle;
     private int pageCount;
-    private boolean availability;
+    private boolean isAvailable;
     private double lateFeeUsd;
 }

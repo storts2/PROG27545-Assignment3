@@ -1,4 +1,4 @@
-package data;
+package sheridan.stortim.librarydataserver.data;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 

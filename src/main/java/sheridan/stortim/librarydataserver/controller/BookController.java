@@ -1,7 +1,7 @@
-package controller;
+package sheridan.stortim.librarydataserver.controller;
 
-import data.Book;
-import data.BookRepository;
+import sheridan.stortim.librarydataserver.data.Book;
+import sheridan.stortim.librarydataserver.data.BookRepository;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PathVariable;
 import org.springframework.web.bind.annotation.RequestMapping;
