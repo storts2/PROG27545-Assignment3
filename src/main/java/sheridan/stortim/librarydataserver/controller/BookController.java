@@ -10,6 +10,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import java.util.List;
+import java.util.NoSuchElementException;
 import java.util.Optional;
 
 @RestController
@@ -34,6 +35,11 @@ public class BookController {
             @Parameter(description = "Book Id")
             @PathVariable String id
     ) {
-        return bookRepository.findById(id);
+        if (bookRepository.findById(id).isEmpty()) {
+            throw new NoSuchElementException("Book not found");
+        }
+        else {
+            return bookRepository.findById(id);
+        }
     }
 }
